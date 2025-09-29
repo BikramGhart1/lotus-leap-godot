@@ -1,0 +1,435 @@
+[gd_scene load_steps=27 format=3 uid="uid://byx3h5bfbf8xw"]
+
+[ext_resource type="PackedScene" uid="uid://crnujcrbtluqv" path="res://player.tscn" id="1_4esnh"]
+[ext_resource type="Texture2D" uid="uid://c35njvbyfyfop" path="res://ground.png" id="2_d712o"]
+[ext_resource type="Texture2D" uid="uid://cf5vff5u51mm8" path="res://boudha2.png" id="2_mt28u"]
+[ext_resource type="Texture2D" uid="uid://bln3fi10nvksh" path="res://sky.png" id="2_ru1rh"]
+[ext_resource type="Texture2D" uid="uid://pn1c7swaag6" path="res://mountainag.png" id="3_v2bis"]
+[ext_resource type="Texture2D" uid="uid://xyscgr80d2qb" path="res://muktinath.png" id="3_yntts"]
+[ext_resource type="Texture2D" uid="uid://6yq114vst328" path="res://boudhanath.png" id="4_q77t3"]
+[ext_resource type="Texture2D" uid="uid://csb8na5jjukal" path="res://clouds.png" id="5_kja1x"]
+[ext_resource type="Texture2D" uid="uid://ia4e8cd7bgjn" path="res://nyatapola.png" id="5_ssqqr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2vsut"]
+size = Vector2(1251, 147.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ei15o"]
+size = Vector2(757.75, 222.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wqplw"]
+size = Vector2(326.938, 62.6875)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y8hic"]
+size = Vector2(326.938, 62.6875)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_obmls"]
+size = Vector2(304, 56.3438)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x4xi2"]
+size = Vector2(326, 60.1719)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_can2n"]
+size = Vector2(346, 60.1719)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aa2ji"]
+size = Vector2(701, 103)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xl7ur"]
+size = Vector2(643.5, 103)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x2ttf"]
+size = Vector2(504, 116)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6746r"]
+size = Vector2(552, 99)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cegvd"]
+size = Vector2(593, 99)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ekjg0"]
+size = Vector2(2369, 157)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8dpak"]
+size = Vector2(1307.5, 129.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ho4ox"]
+size = Vector2(642, 129.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tidrf"]
+size = Vector2(203, 87.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fyrlb"]
+size = Vector2(2498.5, 150.5)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.5, 0.5)
+motion_mirroring = Vector2(1000, 0)
+
+[node name="Sky" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+position = Vector2(1020, 558)
+texture = ExtResource("2_ru1rh")
+
+[node name="ParallaxLayer5" type="ParallaxLayer" parent="ParallaxBackground"]
+position = Vector2(1013, 1613)
+
+[node name="Boudha2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5"]
+position = Vector2(516, -2774)
+texture = ExtResource("2_mt28u")
+
+[node name="Muktinath" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5"]
+position = Vector2(4788, -2039)
+texture = ExtResource("3_yntts")
+
+[node name="Boudhanath" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5"]
+position = Vector2(3494, 224)
+texture = ExtResource("4_q77t3")
+
+[node name="Nyatapola" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5"]
+position = Vector2(203, 102)
+texture = ExtResource("5_ssqqr")
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.6, 0.6)
+motion_mirroring = Vector2(1500, 0)
+
+[node name="Mountainag2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3"]
+position = Vector2(984, 68)
+texture = ExtResource("3_v2bis")
+
+[node name="Mountainag" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3"]
+visible = false
+position = Vector2(925, 249)
+scale = Vector2(0.917969, 0.59375)
+texture = ExtResource("4_q77t3")
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground"]
+
+[node name="Ground2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(1895, 1032)
+scale = Vector2(1.07544, 0.445777)
+texture = ExtResource("2_d712o")
+
+[node name="Ground3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(3142.93, 1023)
+scale = Vector2(0.890729, 0.487532)
+texture = ExtResource("2_d712o")
+
+[node name="Ground4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(2114, 889)
+scale = Vector2(0.593021, 0.338281)
+texture = ExtResource("2_d712o")
+
+[node name="Ground5" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(3241, 431)
+scale = Vector2(0.255886, 0.198047)
+texture = ExtResource("2_d712o")
+
+[node name="Ground28" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(2651, 334)
+scale = Vector2(0.255886, 0.198047)
+texture = ExtResource("2_d712o")
+
+[node name="Ground12" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(2872, 698)
+scale = Vector2(0.255886, 0.198047)
+texture = ExtResource("2_d712o")
+
+[node name="Ground7" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(1640, -7.00002)
+scale = Vector2(0.255886, 0.198047)
+texture = ExtResource("2_d712o")
+
+[node name="Ground8" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(1884, -497)
+scale = Vector2(0.255886, 0.198047)
+texture = ExtResource("2_d712o")
+
+[node name="Ground9" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(853, -755)
+scale = Vector2(0.545612, 0.422168)
+texture = ExtResource("2_d712o")
+
+[node name="Ground11" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(1761, -883)
+scale = Vector2(0.269681, 0.206396)
+texture = ExtResource("2_d712o")
+
+[node name="Ground10" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(2585, -719)
+scale = Vector2(0.545612, 0.422168)
+texture = ExtResource("2_d712o")
+
+[node name="Ground13" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(4075, 2251)
+scale = Vector2(0.939993, 0.569678)
+texture = ExtResource("2_d712o")
+
+[node name="Ground14" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(5246, 2244)
+scale = Vector2(0.939993, 0.569678)
+texture = ExtResource("2_d712o")
+
+[node name="Ground15" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(5653, 1911)
+scale = Vector2(0.461403, 0.375464)
+texture = ExtResource("2_d712o")
+
+[node name="Ground16" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(6136, 1589)
+scale = Vector2(0.461403, 0.375464)
+texture = ExtResource("2_d712o")
+
+[node name="Ground17" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(5198, 1285)
+scale = Vector2(0.42992, 0.343982)
+texture = ExtResource("2_d712o")
+
+[node name="Ground18" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(6072, 926)
+scale = Vector2(0.393201, 0.386169)
+texture = ExtResource("2_d712o")
+
+[node name="Ground19" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(6990, 593)
+scale = Vector2(0.507264, 0.387732)
+texture = ExtResource("2_d712o")
+
+[node name="Ground20" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(7266, 293)
+scale = Vector2(0.507264, 0.387732)
+texture = ExtResource("2_d712o")
+
+[node name="Ground32" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(7718, -92)
+scale = Vector2(0.507264, 0.387732)
+texture = ExtResource("2_d712o")
+
+[node name="Ground21" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(5108, 101)
+scale = Vector2(0.507264, 0.387732)
+texture = ExtResource("2_d712o")
+
+[node name="Ground22" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(5767, 89)
+scale = Vector2(0.507264, 0.387732)
+texture = ExtResource("2_d712o")
+
+[node name="Ground23" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(6654, -307)
+scale = Vector2(0.507264, 0.387732)
+texture = ExtResource("2_d712o")
+
+[node name="Ground24" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(196, 1926)
+scale = Vector2(0.507264, 0.387732)
+texture = ExtResource("2_d712o")
+
+[node name="Ground33" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(962.338, 1737)
+scale = Vector2(0.157285, 0.25)
+texture = ExtResource("2_d712o")
+
+[node name="Ground34" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(1542, 2128)
+scale = Vector2(0.157285, 0.25)
+texture = ExtResource("2_d712o")
+
+[node name="Ground25" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(1958, 2249)
+scale = Vector2(0.507264, 0.387732)
+texture = ExtResource("2_d712o")
+
+[node name="Ground26" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(3141.82, 2356.43)
+scale = Vector2(0.507538, 0.40871)
+texture = ExtResource("2_d712o")
+
+[node name="Ground27" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(2509, 2356)
+scale = Vector2(0.507538, 0.40871)
+texture = ExtResource("2_d712o")
+
+[node name="Ground6" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(2175, 167)
+scale = Vector2(0.237136, 0.193359)
+texture = ExtResource("2_d712o")
+
+[node name="Ground29" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(1240, -193)
+scale = Vector2(0.237136, 0.193359)
+texture = ExtResource("2_d712o")
+
+[node name="Ground30" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(1251.12, -193)
+scale = Vector2(0.254505, 0.193359)
+texture = ExtResource("2_d712o")
+
+[node name="Ground31" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(1678, -429)
+scale = Vector2(0.254505, 0.223242)
+texture = ExtResource("2_d712o")
+
+[node name="Ground" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2(601, 573)
+scale = Vector2(0.966167, 0.379758)
+texture = ExtResource("2_d712o")
+
+[node name="Panel" type="Panel" parent="ParallaxBackground/ParallaxLayer2"]
+visible = false
+offset_left = 5.0
+offset_top = 565.0
+offset_right = 1177.0
+offset_bottom = 707.0
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(2, 2)
+motion_mirroring = Vector2(1000, 0)
+
+[node name="Clouds" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4"]
+position = Vector2(1036, 303)
+texture = ExtResource("5_kja1x")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(593.5, 740.25)
+shape = SubResource("RectangleShape2D_2vsut")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2113.13, 1108)
+shape = SubResource("RectangleShape2D_ei15o")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2871.53, 791.656)
+shape = SubResource("RectangleShape2D_wqplw")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(3242, 527)
+shape = SubResource("RectangleShape2D_y8hic")
+
+[node name="CollisionShape2D27" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2651, 429)
+shape = SubResource("RectangleShape2D_y8hic")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2174, 261)
+shape = SubResource("RectangleShape2D_obmls")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1640, 88.9141)
+shape = SubResource("RectangleShape2D_x4xi2")
+
+[node name="CollisionShape2D28" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1249, -100)
+shape = SubResource("RectangleShape2D_x4xi2")
+
+[node name="CollisionShape2D29" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1682, -314)
+shape = SubResource("RectangleShape2D_x4xi2")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1884, -405)
+shape = SubResource("RectangleShape2D_x4xi2")
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1760, -778)
+shape = SubResource("RectangleShape2D_can2n")
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(853.5, -538.5)
+shape = SubResource("RectangleShape2D_aa2ji")
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2585, -503)
+shape = SubResource("RectangleShape2D_aa2ji")
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(5108.25, 290)
+shape = SubResource("RectangleShape2D_xl7ur")
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(5767, 288)
+shape = SubResource("RectangleShape2D_xl7ur")
+
+[node name="CollisionShape2D14" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(6654, -114)
+shape = SubResource("RectangleShape2D_xl7ur")
+
+[node name="CollisionShape2D15" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(7266, 490)
+shape = SubResource("RectangleShape2D_xl7ur")
+
+[node name="CollisionShape2D30" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(7723, 100)
+shape = SubResource("RectangleShape2D_xl7ur")
+
+[node name="CollisionShape2D16" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(6990, 769)
+shape = SubResource("RectangleShape2D_xl7ur")
+
+[node name="CollisionShape2D17" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(6073, 1116)
+shape = SubResource("RectangleShape2D_x2ttf")
+
+[node name="CollisionShape2D18" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(5195, 1456.5)
+shape = SubResource("RectangleShape2D_6746r")
+
+[node name="CollisionShape2D19" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(6134.5, 1780)
+shape = SubResource("RectangleShape2D_cegvd")
+
+[node name="CollisionShape2D20" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(5653, 2098)
+shape = SubResource("RectangleShape2D_cegvd")
+
+[node name="CollisionShape2D21" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(4655.5, 2520.5)
+shape = SubResource("RectangleShape2D_ekjg0")
+
+[node name="CollisionShape2D22" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2831, 2559.25)
+shape = SubResource("RectangleShape2D_8dpak")
+
+[node name="CollisionShape2D23" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1965, 2463)
+shape = SubResource("RectangleShape2D_ho4ox")
+
+[node name="CollisionShape2D24" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(194, 2106)
+shape = SubResource("RectangleShape2D_ho4ox")
+
+[node name="CollisionShape2D25" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1238, 2030)
+shape = SubResource("RectangleShape2D_tidrf")
+
+[node name="CollisionShape2D31" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1238, 2030)
+shape = SubResource("RectangleShape2D_tidrf")
+
+[node name="CollisionShape2D33" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1541, 2244)
+shape = SubResource("RectangleShape2D_tidrf")
+
+[node name="CollisionShape2D32" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(963, 1852)
+shape = SubResource("RectangleShape2D_tidrf")
+
+[node name="CollisionShape2D26" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(725, 1611)
+shape = SubResource("RectangleShape2D_tidrf")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2466, 1224)
+shape = SubResource("RectangleShape2D_fyrlb")
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("1_4esnh")]
+position = Vector2(203, 368)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D"]
+position = Vector2(87, -116)
+limit_left = 0
